@@ -2,3 +2,4 @@
 /dist/
 *.db
 *.sqlite
+__pycache__
